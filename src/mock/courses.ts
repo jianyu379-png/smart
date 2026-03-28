@@ -1,0 +1,65 @@
+import type { Course, VideoResource } from '@/types'
+
+export const mockCourses: Course[] = [
+  {
+    id: 'c001',
+    name: '数据结构与算法',
+    subject: '计算机科学',
+    teacher: '张明教授',
+    videoCount: 32,
+    totalDuration: 2880,
+    status: 'completed',
+    createdAt: '2025-09-01',
+  },
+  {
+    id: 'c002',
+    name: '高等数学（上）',
+    subject: '数学',
+    teacher: '李华教授',
+    videoCount: 48,
+    totalDuration: 4320,
+    status: 'completed',
+    createdAt: '2025-09-01',
+  },
+  {
+    id: 'c003',
+    name: '操作系统原理',
+    subject: '计算机科学',
+    teacher: '王强教授',
+    videoCount: 28,
+    totalDuration: 2520,
+    status: 'processing',
+    createdAt: '2025-10-15',
+  },
+  {
+    id: 'c004',
+    name: '计算机网络',
+    subject: '计算机科学',
+    teacher: '刘洋教授',
+    videoCount: 24,
+    totalDuration: 2160,
+    status: 'processing',
+    createdAt: '2025-11-01',
+  },
+  {
+    id: 'c005',
+    name: '线性代数',
+    subject: '数学',
+    teacher: '陈婷教授',
+    videoCount: 20,
+    totalDuration: 1800,
+    status: 'pending',
+    createdAt: '2026-01-10',
+  },
+]
+
+export const mockVideos: VideoResource[] = [
+  { id: 'v001', courseId: 'c001', title: '第1讲：绪论与时间复杂度', duration: 90, status: 'completed', progress: 100, createdAt: '2025-09-02' },
+  { id: 'v002', courseId: 'c001', title: '第2讲：线性表', duration: 95, status: 'completed', progress: 100, createdAt: '2025-09-05' },
+  { id: 'v003', courseId: 'c001', title: '第3讲：栈与队列', duration: 88, status: 'completed', progress: 100, createdAt: '2025-09-09' },
+  { id: 'v004', courseId: 'c001', title: '第4讲：树与二叉树', duration: 102, status: 'completed', progress: 100, createdAt: '2025-09-12' },
+  { id: 'v005', courseId: 'c001', title: '第5讲：图的基本概念', duration: 85, status: 'processing', progress: 72, createdAt: '2025-09-16' },
+  { id: 'v006', courseId: 'c001', title: '第6讲：排序算法', duration: 110, status: 'processing', progress: 45, createdAt: '2025-09-19' },
+  { id: 'v007', courseId: 'c002', title: '第1讲：函数与极限', duration: 90, status: 'completed', progress: 100, createdAt: '2025-09-02' },
+  { id: 'v008', courseId: 'c002', title: '第2讲：导数与微分', duration: 95, status: 'completed', progress: 100, createdAt: '2025-09-05' },
+]

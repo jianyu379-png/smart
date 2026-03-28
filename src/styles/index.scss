@@ -1,0 +1,230 @@
+@use 'variables' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  width: 100%;
+  height: 100%;
+  font-family: 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: $bg-color;
+  color: $text-primary;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+  &:hover {
+    background: rgba(0, 0, 0, 0.25);
+  }
+}
+
+// Element Plus 主题覆盖
+.el-menu {
+  border-right: none !important;
+  background-color: transparent !important;
+}
+
+.el-sub-menu__title,
+.el-menu-item {
+  color: $text-secondary !important;
+  &:hover {
+    color: $primary-color !important;
+    background-color: #eef2ff !important;
+  }
+  &.is-active {
+    color: $primary-color !important;
+    background: linear-gradient(90deg, #eef2ff 0%, transparent 100%) !important;
+    border-right: 3px solid $primary-color;
+  }
+}
+
+.el-sub-menu.is-active > .el-sub-menu__title {
+  color: $text-primary !important;
+}
+
+// 通用工具类
+.page-container {
+  padding: $content-padding;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.page-header {
+  margin-bottom: 20px;
+  h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: $text-primary;
+    position: relative;
+    padding-left: 14px;
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 4px;
+      height: 20px;
+      background: $gradient-primary;
+      border-radius: 2px;
+    }
+  }
+  p {
+    color: $text-secondary;
+    font-size: 13px;
+    margin-top: 6px;
+    padding-left: 14px;
+  }
+}
+
+.stat-card {
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-md;
+  padding: 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: $gradient-primary;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  &:hover {
+    border-color: $border-glow;
+    box-shadow: $shadow-glow;
+    transform: translateY(-2px);
+    &::before {
+      opacity: 1;
+    }
+  }
+}
+
+.chart-card {
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-md;
+  padding: 20px;
+  .chart-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: $text-primary;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: $primary-color;
+      margin-right: 8px;
+      box-shadow: 0 0 6px rgba(79, 70, 229, 0.4);
+      display: inline-block;
+    }
+  }
+}
+
+.glow-text {
+  background: $gradient-primary;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// 动画
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(79, 70, 229, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(79, 70, 229, 0.35);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+// Element Plus 覆盖
+.el-table {
+  --el-table-bg-color: #fff !important;
+  --el-table-tr-bg-color: #fff !important;
+  --el-table-header-bg-color: #f9fafb !important;
+  --el-table-row-hover-bg-color: #eef2ff !important;
+  --el-table-border-color: #e5e7eb !important;
+  --el-table-text-color: #1f2937 !important;
+  --el-table-header-text-color: #6b7280 !important;
+}
+
+.el-card {
+  --el-card-bg-color: #ffffff;
+  --el-card-border-color: #e5e7eb;
+  color: $text-primary;
+}
+
+.el-dialog {
+  --el-dialog-bg-color: #ffffff;
+  --el-dialog-title-font-size: 16px;
+}
+
+.el-button--primary {
+  --el-button-bg-color: #{$primary-color};
+  --el-button-border-color: #{$primary-color};
+}
+
+.el-input__wrapper {
+  background-color: #ffffff !important;
+  box-shadow: 0 0 0 1px #d1d5db inset !important;
+}
+
+.el-input__inner {
+  color: $text-primary !important;
+}
+
+.el-select__wrapper {
+  background-color: #ffffff !important;
+  box-shadow: 0 0 0 1px #d1d5db inset !important;
+}
+
+.el-tag {
+  border-color: transparent;
+}
+
+.el-pagination {
+  --el-pagination-bg-color: transparent;
+  --el-pagination-text-color: #{$text-secondary};
+  --el-pagination-button-bg-color: #ffffff;
+  --el-pagination-hover-color: #{$primary-color};
+}

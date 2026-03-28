@@ -1,0 +1,46 @@
+// 主色系
+$primary-color: #4f46e5;
+$primary-dark: #eef2ff;
+$primary-deeper: #e0e7ff;
+$bg-color: #f5f7fa;
+$bg-card: #ffffff;
+$bg-card-hover: #f9fafb;
+$sidebar-bg: #ffffff;
+$topbar-bg: rgba(255, 255, 255, 0.92);
+
+// 辅助色
+$accent-cyan: #0891b2;
+$accent-purple: #7c3aed;
+$accent-orange: #ea580c;
+$accent-green: #059669;
+$accent-red: #dc2626;
+$accent-yellow: #d97706;
+
+// 文本色
+$text-primary: #1f2937;
+$text-secondary: #6b7280;
+$text-muted: #9ca3af;
+
+// 边框
+$border-color: #e5e7eb;
+$border-glow: rgba(79, 70, 229, 0.25);
+
+// 阴影
+$shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+$shadow-glow: 0 4px 14px rgba(79, 70, 229, 0.1);
+
+// 尺寸
+$sidebar-width: 240px;
+$sidebar-collapsed-width: 64px;
+$topbar-height: 56px;
+$content-padding: 20px;
+
+// 圆角
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 16px;
+
+// 渐变
+$gradient-primary: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+$gradient-card: #ffffff;
+$gradient-sidebar: #ffffff;
